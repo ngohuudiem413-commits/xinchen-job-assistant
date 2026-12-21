@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8>
+<style>
+body{width:295px;padding:16px;font:14px/1.6 "Microsoft YaHei";color:#20242b}
+h2{margin:0}button,input{border:0;border-radius:10px;padding:10px;font:inherit;background:#eef3fa;color:#125fae}
+button{cursor:pointer;margin:4px 0}input{width:52px}.full{display:block;width:100%;background:#076bdf;color:white}
+button:disabled{opacity:.45;cursor:default}small{display:block;color:#677386;margin:8px 0}#message{color:#125fae}
+</style>
+<h2>收藏快照</h2>
+<small>自动收集会从第 1 页开始翻页。保持收藏标签页打开，期间请勿手动切页。关闭弹窗后可再次打开查看进度。</small>
+<label>总页数 <input id="total" type="number" min="1" max="50" value="5"></label>
+<button id="auto">自动收集全部页</button>
+<p id="message"></p><b id="summary"></b>
+<small id="pages"></small>
+<small>已有收藏文件可直接载入，替换本次暂存。</small>
+<input type="file" accept=".json" id="load" style="width:92%">
+<button id="details" class="full">补全详情 / 继续</button>
+<small>将在当前 BOSS 标签页依次打开岗位，只读页面。可随时停止，遇到验证会暂停。</small>
+<button id="export" class="full">合并导出 JSON</button>
+<button id="append">追加当前页</button> <button id="stop">停止</button> <button id="clear">清空</button>
+<small>同页追加会替换该页。暂存仅在本次浏览器会话有效，退出前请导出。</small>
+<script src="popup.js"></script>

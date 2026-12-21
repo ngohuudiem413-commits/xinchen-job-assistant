@@ -1,0 +1,6 @@
+{
+ "manifest_version":3,"name":"昕辰 · 收藏快照","version":"1.2",
+ "permissions":["activeTab","scripting","storage"],
+ "background":{"service_worker":"worker.js"},
+ "action":{"default_title":"读取已加载的 BOSS 收藏","default_popup":"popup.html"}
+}

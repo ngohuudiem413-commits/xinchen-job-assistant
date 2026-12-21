@@ -1,0 +1,14 @@
+*.json
+!boss/manifest.json
+*.docx
+*.pdf
+*.jpg
+*.png
+*.webp
+*.zip
+*.txt
+.env*
+*.xc
+*.html
+!index.html
+!boss/popup.html
